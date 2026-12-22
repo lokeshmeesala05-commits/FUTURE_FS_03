@@ -3,293 +3,679 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PRABHU TAILORS - Premium Tailoring & Clothing in Visakhapatnam</title>
-    <meta name="description" content="PRABHU TAILORS (Ladies & Gents) - A family-run, premium tailoring and readymade clothing store in Devada, Visakhapatnam. Specializing in custom stitching, blouses, suits, and alterations.">
-    <link rel="stylesheet" href="style.css">
+    <title>PRABHU TAILORS | Ladies &amp; Gents Tailoring &amp; Readymade Clothing in Devada, Visakhapatnam</title>
+    <meta name="description" content="PRABHU TAILORS (Ladies &amp; Gents) is a family-run tailoring shop and readymade clothing store in Devada, Visakhapatnam managed by M. Vijaya Kumar and M. Jaya. Custom blouse &amp; shirt stitching, saree pico &amp; fall, alterations, shirts, trousers, lungis, sarees, and more.">
+    <meta name="keywords" content="Prabhu Tailors, Devada tailors, Visakhapatnam tailoring, ladies tailor Visakhapatnam, gents tailor Devada, blouse stitching, saree pico fall, custom shirt stitching, readymade clothing Devada">
+    <meta name="author" content="PRABHU TAILORS">
+    <meta name="theme-color" content="#1a237e">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="PRABHU TAILORS — Ladies &amp; Gents Tailoring &amp; Clothing, Visakhapatnam">
+    <meta property="og:description" content="Family-run custom tailoring and readymade clothing store at Nammi Doddi Centre, Devada, Visakhapatnam. Managed by M. Vijaya Kumar &amp; M. Jaya.">
+    <meta property="og:image" content="assets/images/hero.png">
+    <meta property="og:locale" content="en_IN">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PRABHU TAILORS — Ladies &amp; Gents Tailoring &amp; Clothing">
+    <meta name="twitter:description" content="Custom stitching, alterations, and quality readymade clothing in Devada, Visakhapatnam.">
+    <meta name="twitter:image" content="assets/images/hero.png">
+
+    <!-- Preload critical hero image -->
+    <link rel="preload" as="image" href="assets/images/hero.png">
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Structured Data (Local Business) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ClothingStore",
+        "name": "PRABHU TAILORS",
+        "description": "Family-run Ladies & Gents custom tailoring shop and readymade clothing store in Devada, Visakhapatnam.",
+        "telephone": "+916300869724",
+        "url": "https://future-fs-03-six-nu.vercel.app/",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Nammi Doddi Centre, Ward no : 77, Devada",
+            "addressLocality": "Visakhapatnam",
+            "postalCode": "530031",
+            "addressCountry": "IN"
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday",
+                    "Saturday",
+                    "Sunday"
+                ],
+                "opens": "09:00",
+                "closes": "20:00"
+            }
+        ],
+        "paymentAccepted": "PhonePe, Google Pay, BharatPe, Cash",
+        "hasMap": "https://maps.app.goo.gl/Y1hPBiWTHHxTfNqq9"
+    }
+    </script>
 </head>
 <body>
+    <!-- Accessibility Skip Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
     <!-- Navbar -->
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Primary Navigation">
         <div class="nav-container">
-            <a href="#" class="logo">
+            <a href="#home" class="logo" aria-label="PRABHU TAILORS Home">
                 <span class="logo-text">PRABHU TAILORS</span>
-                <span class="logo-subtext">LADIES & GENTS</span>
+                <span class="logo-subtext">LADIES &amp; GENTS</span>
             </a>
-            <div class="nav-links">
+
+            <div class="nav-links" id="primary-nav">
                 <a href="#home">Home</a>
                 <a href="#services">Services</a>
-                <a href="#products">Products</a>
-                <a href="#about">About Us</a>
+                <a href="#products">Collection</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#about">About</a>
                 <a href="#contact">Contact</a>
+                <a href="https://wa.me/916300869724" target="_blank" rel="noopener" class="nav-cta">
+                    <i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp
+                </a>
             </div>
-            <div class="mobile-menu-btn">
-                <i class="fas fa-bars"></i>
-            </div>
+
+            <button type="button" class="mobile-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
         </div>
     </nav>
 
     <!-- Mobile Menu Overlay -->
-    <div class="mobile-menu-overlay">
-        <div class="close-menu"><i class="fas fa-times"></i></div>
-        <a href="#home" class="mobile-link">Home</a>
-        <a href="#services" class="mobile-link">Services</a>
-        <a href="#products" class="mobile-link">Products</a>
-        <a href="#about" class="mobile-link">About Us</a>
-        <a href="#contact" class="mobile-link">Contact</a>
+    <div class="mobile-menu-overlay" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile Navigation" aria-hidden="true">
+        <button type="button" class="close-menu" aria-label="Close menu">
+            <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="mobile-menu-brand">
+            <span class="logo-text">PRABHU TAILORS</span>
+            <span class="logo-subtext">LADIES &amp; GENTS</span>
+        </div>
+        <div class="mobile-links-list">
+            <a href="#home" class="mobile-link">Home</a>
+            <a href="#services" class="mobile-link">Services</a>
+            <a href="#products" class="mobile-link">Collection</a>
+            <a href="#gallery" class="mobile-link">Gallery</a>
+            <a href="#about" class="mobile-link">About Us</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+        </div>
+        <div class="mobile-menu-actions">
+            <a href="https://wa.me/916300869724" target="_blank" rel="noopener" class="btn btn-whatsapp">
+                <i class="fab fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp
+            </a>
+            <a href="tel:+916300869724" class="btn btn-outline-light">
+                <i class="fas fa-phone-alt" aria-hidden="true"></i> +91 63008 69724
+            </a>
+        </div>
     </div>
 
-    <!-- Hero Section -->
-    <header id="home" class="hero section">
-        <div class="hero-bg" style="background-image: url('assets/images/hero.png');"></div>
-        <div class="hero-content fade-in-up">
-            <h1>Master Craftsmanship for the Modern Wardrobe</h1>
-            <p>Your trusted family-run tailoring shop & readymade clothing store in Visakhapatnam.</p>
-            <p class="managed-by" style="font-size: 1.1rem; color: var(--accent-color); font-weight: 500; margin-top: -30px; margin-bottom: 40px;">Managed by M. Vijaya Kumar & M. Jaya</p>
-            <div class="hero-buttons">
-                <a href="#services" class="btn btn-primary">Explore Services</a>
-                <a href="https://wa.me/916300869724" target="_blank" rel="noopener" class="btn btn-secondary"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
-            </div>
-        </div>
-    </header>
+    <main id="main-content">
+        <!-- Hero Section -->
+        <header id="home" class="hero">
+            <div class="hero-bg" style="background-image: url('assets/images/hero.png');" role="img" aria-label="Classic sewing machine and fine fabrics inside Prabhu Tailors"></div>
+            <div class="hero-overlay" aria-hidden="true"></div>
+            <div class="container hero-inner">
+                <div class="hero-content fade-in-up">
+                    <span class="hero-eyebrow">
+                        <i class="fas fa-cut" aria-hidden="true"></i>
+                        Family-Run Tailoring &amp; Clothing &bull; Devada, Visakhapatnam
+                    </span>
+                    <h1>Precision Tailoring &amp; Everyday Clothing You Can Trust</h1>
+                    <p class="hero-subtitle">Custom stitching for ladies &amp; gents paired with a thoughtfully stocked readymade collection — delivered with care by <strong>M. Vijaya Kumar &amp; M. Jaya</strong>.</p>
 
-    <!-- Why Choose Us Section -->
-    <section id="features" class="features section">
-        <div class="container">
-            <div class="section-header text-center fade-in-up">
-                <h2>Why Choose PRABHU TAILORS?</h2>
-                <p>We don't just stitch clothes, we create comfort and confidence.</p>
-            </div>
-            
-            <div class="features-grid fade-in-up">
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-users"></i></div>
-                    <h3>Family-Run Business</h3>
-                    <p>Trusted family-run business with personal customer care delivered by our family to yours.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-cut"></i></div>
-                    <h3>Perfect Fitting</h3>
-                    <p>Expert custom stitching ensuring a precise fit tailored flawlessly to your measurements.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-tags"></i></div>
-                    <h3>Affordable Pricing</h3>
-                    <p>Premium quality wear at highly competitive and affordable prices compared to branded stores.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-store"></i></div>
-                    <h3>All-in-One Stop</h3>
-                    <p>Both bespoke tailoring and readymade clothing conveniently available in one place.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-shipping-fast"></i></div>
-                    <h3>Quick Service</h3>
-                    <p>Fast delivery and efficient service perfectly matching your lifestyle and schedules.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-award"></i></div>
-                    <h3>Experienced Tailors</h3>
-                    <p>Professional tailors with years of proven expertise in crafting stunning attire.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+                    <div class="hero-buttons">
+                        <a href="#products" class="btn btn-gold">
+                            <i class="fas fa-th-large" aria-hidden="true"></i> Explore Collection
+                        </a>
+                        <a href="https://wa.me/916300869724?text=Hello%20Prabhu%20Tailors%2C%20I%20would%20like%20to%20enquire%20about%20tailoring%20or%20clothing." target="_blank" rel="noopener" class="btn btn-whatsapp">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp
+                        </a>
+                    </div>
 
-    <!-- Services Section -->
-    <section id="services" class="services section bg-light">
-        <div class="container">
-            <div class="section-header text-center fade-in-up">
-                <h2>Our Custom Tailoring Services</h2>
-                <p>Exquisite stitching for ladies and gents.</p>
-            </div>
-            
-            <div class="services-grid fade-in-up">
-                <div class="service-card">
-                    <img src="assets/images/services.png" alt="Saree and Blouse Stitching" class="service-img">
-                    <div class="service-content">
-                        <h3>Ladies Specialist</h3>
-                        <ul>
-                            <li><i class="fas fa-check"></i> Designer Blouse Stitching</li>
-                            <li><i class="fas fa-check"></i> Saree Pico and Fall</li>
-                            <li><i class="fas fa-check"></i> Lining Work</li>
-                            <li><i class="fas fa-check"></i> Custom Dresses</li>
-                        </ul>
-                    </div>
-                </div>
-                
-                <div class="service-card">
-                    <img src="assets/images/gents.png" alt="Gents Tailoring" class="service-img">
-                    <div class="service-content">
-                        <h3>Gents Specialist</h3>
-                        <ul>
-                            <li><i class="fas fa-check"></i> Custom Shirt Stitching</li>
-                            <li><i class="fas fa-check"></i> Pant Stitching</li>
-                            <li><i class="fas fa-check"></i> Expert Alterations</li>
-                            <li><i class="fas fa-check"></i> Perfect Fit Adjustments</li>
-                        </ul>
+                    <div class="hero-meta">
+                        <div class="hero-meta-item">
+                            <i class="fas fa-clock" aria-hidden="true"></i>
+                            <span>Open Daily: 9:00 AM – 8:00 PM</span>
+                        </div>
+                        <div class="hero-meta-divider" aria-hidden="true"></div>
+                        <div class="hero-meta-item">
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                            <span>Nammi Doddi Centre, Devada</span>
+                        </div>
+                        <div class="hero-meta-divider" aria-hidden="true"></div>
+                        <a href="tel:+916300869724" class="hero-meta-item hero-meta-link">
+                            <i class="fas fa-phone-alt" aria-hidden="true"></i>
+                            <span>+91 63008 69724</span>
+                        </a>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </header>
 
-    <!-- Products Section -->
-    <section id="products" class="products section">
-        <div class="container">
-            <div class="section-header text-center fade-in-up">
-                <h2>Premium Readymade Collection</h2>
-                <p>High-quality clothing available in store.</p>
-            </div>
-            
-            <div class="products-grid fade-in-up">
-                <!-- Product Items -->
-                <div class="product-item">
-                    <div class="product-icon"><i class="fas fa-tshirt"></i></div>
-                    <h3>Shirts & T-Shirts</h3>
+        <!-- Why Choose Us Section -->
+        <section id="features" class="features section">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="section-eyebrow">Why Choose Us</span>
+                    <h2>Craftsmanship Built on Trust</h2>
+                    <p>We don't just stitch clothes — we create comfort, confidence, and lasting fit for the whole family.</p>
                 </div>
-                <div class="product-item">
-                    <div class="product-icon"><i class="fab fa-shirtsinbulk"></i></div>
-                    <h3>Pants & Trousers</h3>
-                </div>
-                <div class="product-item">
-                    <div class="product-icon"><i class="fas fa-vest"></i></div>
-                    <h3>Innerwear</h3>
-                </div>
-                <div class="product-item">
-                    <div class="product-icon"><i class="fas fa-running"></i></div>
-                    <h3>Shorts & Tracks</h3>
-                </div>
-                <div class="product-item">
-                    <div class="product-icon"><i class="fas fa-layer-group"></i></div>
-                    <h3>Lungis</h3>
-                </div>
-                <div class="product-item">
-                    <div class="product-icon"><i class="fas fa-female"></i></div>
-                    <h3>Sarees & Blouse Pieces</h3>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Reviews Section -->
-    <section id="reviews" class="reviews section">
-        <div class="container">
-            <div class="section-header text-center fade-in-up">
-                <h2>What Our Customers Say</h2>
-                <p>Trusted by the community for excellent fitting and affordable pricing.</p>
+                <div class="features-grid fade-in-up">
+                    <article class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-users" aria-hidden="true"></i></div>
+                        <h3>Family-Run Business</h3>
+                        <p>Trusted family-run shop with personal customer care delivered from our family to yours.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-cut" aria-hidden="true"></i></div>
+                        <h3>Perfect Fitting</h3>
+                        <p>Expert custom stitching ensuring a precise fit tailored cleanly to your measurements.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-tags" aria-hidden="true"></i></div>
+                        <h3>Affordable Pricing</h3>
+                        <p>Quality tailoring and readymade wear at fair, honest prices compared to branded stores.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-store" aria-hidden="true"></i></div>
+                        <h3>All-in-One Stop</h3>
+                        <p>Both bespoke tailoring and everyday readymade clothing conveniently under one roof.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-shipping-fast" aria-hidden="true"></i></div>
+                        <h3>Quick Service</h3>
+                        <p>Dependable turnaround and prompt alterations that respect your schedule.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-award" aria-hidden="true"></i></div>
+                        <h3>Experienced Tailors</h3>
+                        <p>Skilled craftsmanship with dedicated attention to stitching, finishing, and detail.</p>
+                    </article>
+                </div>
             </div>
-            <div class="reviews-grid fade-in-up">
-                <div class="review-card">
-                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                    <p>"Excellent stitching quality and perfect fit for my shirts. Very affordable as well!"</p>
-                    <h3>- Rajesh K.</h3>
-                </div>
-                <div class="review-card">
-                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                    <p>"Great experience. The blouse was stitched exactly as I requested and delivered on time."</p>
-                    <h3>- Lakshmi P.</h3>
-                </div>
-                <div class="review-card">
-                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                    <p>"Family run shop with very friendly owners. I am a regular customer for all my alterations."</p>
-                    <h3>- Anand V.</h3>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- About Section -->
-    <section id="about" class="about section bg-light">
-        <div class="container">
-            <div class="about-flex fade-in-up">
-                <div class="about-text">
-                    <h2>About Prabhu Tailors</h2>
-                    <p class="lead">Serving the Devada community with passion and precision.</p>
-                    <p>PRABHU TAILORS is a family-run tailoring shop managed by <strong>M. Vijaya Kumar</strong> and <strong>M. Jaya</strong>. We provide quality stitching and affordable clothing for all customers with perfect fitting and care.</p>
+        <!-- Tailoring Services Section -->
+        <section id="services" class="services section bg-light">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="section-eyebrow">Tailoring Services</span>
+                    <h2>Custom Stitching for Ladies &amp; Gents</h2>
+                    <p>Dedicated expertise for traditional wear, formal clothing, and everyday alterations.</p>
                 </div>
-                <div class="about-image">
-                    <!-- The mockup div -->
-                    <div class="storefront-mockup">
-                        <i class="fas fa-store"></i>
-                        <span>Visit Our Store</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Contact & Map Section -->
-    <section id="contact" class="contact section">
-        <div class="container">
-            <div class="section-header text-center fade-in-up">
-                <h2>Visit Us Today</h2>
-                <p>We look forward to serving your clothing needs.</p>
-            </div>
-            
-            <div class="contact-grid fade-in-up">
-                <div class="contact-info">
-                    <div class="contact-card">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <h3>Location</h3>
-                        <p>Nammi Doddi Centre<br>Ward no : 77, Devada<br>Visakhapatnam, India - 530031</p>
-                    </div>
-                    <div class="contact-card">
-                        <i class="fas fa-phone-alt"></i>
-                        <h3>Call Us</h3>
-                        <p><a href="tel:+916300869724">+91 63008 69724</a></p>
-                    </div>
-                    <div class="contact-card">
-                        <i class="fab fa-whatsapp"></i>
-                        <h3>WhatsApp</h3>
-                        <p><a href="https://wa.me/916300869724" target="_blank" rel="noopener">Chat with us directly</a></p>
-                    </div>
-                    <div class="contact-card">
-                        <i class="fas fa-clock"></i>
-                        <h3>Business Hours</h3>
-                        <p>9:00 AM to 8:00 PM<br>(Mon - Sun)</p>
-                    </div>
-                    <div class="contact-card">
-                        <i class="fas fa-wallet"></i>
-                        <h3>Payments Accepted</h3>
-                        <p>PhonePe, Google Pay, BharatPe, Cash</p>
-                    </div>
-                </div>
-                
-                <div class="map-container">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3800.741916327653!2d83.1558299!3d17.5413159!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a390d4f3bcf0703%3A0xbc226dbcc09569de!2sNammi%20Doddi%20Centre%2C%20Devada!5e0!3m2!1sen!2sin!4v1712604000000!5m2!1sen!2sin" title="Google Maps Location" style="border:0; width:100%; height:100%;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                    <div class="map-overlay-btn">
-                        <a href="https://maps.app.goo.gl/Y1hPBiWTHHxTfNqq9" target="_blank" rel="noopener" class="btn btn-primary"><i class="fas fa-location-arrow"></i> Get Directions</a>
-                    </div>
+                <div class="services-grid fade-in-up">
+                    <article class="service-card">
+                        <div class="service-media">
+                            <img src="assets/images/services.png" alt="Designer embroidered green blouse displayed with silk sarees" class="service-img" loading="lazy" decoding="async">
+                            <span class="service-badge">Ladies Specialist</span>
+                        </div>
+                        <div class="service-content">
+                            <h3>Ladies Tailoring</h3>
+                            <p class="service-desc">Carefully finished blouses, saree detailing, and custom-fit dresses crafted to your preferred style and comfort.</p>
+                            <ul class="service-list">
+                                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Designer Blouse Stitching</li>
+                                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Saree Pico and Fall</li>
+                                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Lining Work</li>
+                                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Custom Dresses</li>
+                            </ul>
+                            <a href="https://wa.me/916300869724?text=Hello%20Prabhu%20Tailors%2C%20I%20would%20like%20to%20enquire%20about%20Ladies%20Tailoring%20services." target="_blank" rel="noopener" class="service-link">
+                                Enquire on WhatsApp <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-media">
+                            <img src="assets/images/gents.png" alt="Master tailor selecting navy and charcoal suit fabrics with measuring tape" class="service-img" loading="lazy" decoding="async">
+                            <span class="service-badge">Gents Specialist</span>
+                        </div>
+                        <div class="service-content">
+                            <h3>Gents Tailoring</h3>
+                            <p class="service-desc">Sharp custom shirts, well-tailored trousers, and dependable alterations for a neat, confident everyday fit.</p>
+                            <ul class="service-list">
+                                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Custom Shirt Stitching</li>
+                                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Pant Stitching</li>
+                                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Expert Alterations</li>
+                                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Perfect Fit Adjustments</li>
+                            </ul>
+                            <a href="https://wa.me/916300869724?text=Hello%20Prabhu%20Tailors%2C%20I%20would%20like%20to%20enquire%20about%20Gents%20Tailoring%20services." target="_blank" rel="noopener" class="service-link">
+                                Enquire on WhatsApp <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <!-- Products / Readymade Collection Section -->
+        <section id="products" class="products section">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="section-eyebrow">Readymade Collection</span>
+                    <h2>Quality Clothing Available In Store</h2>
+                    <p>Everyday essentials and traditional wear curated for comfort, durability, and value. Visit our shop or ask about availability on WhatsApp.</p>
+                </div>
+
+                <div class="products-grid fade-in-up">
+                    <article class="product-card">
+                        <div class="product-media">
+                            <img src="assets/images/product-shirts.jpg" alt="Neatly folded and hanging cotton shirts and T-shirts" loading="lazy" decoding="async">
+                            <span class="product-tag">Gents &amp; Casual</span>
+                        </div>
+                        <div class="product-body">
+                            <h3>Shirts &amp; T-Shirts</h3>
+                            <p>Comfortable formal shirts, everyday cotton shirts, and casual T-shirts in dependable fits.</p>
+                            <div class="product-chips">
+                                <span>Shirts</span>
+                                <span>T-Shirts</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-media">
+                            <img src="assets/images/product-pants.jpg" alt="Folded formal trousers and cotton pants stacked neatly" loading="lazy" decoding="async">
+                            <span class="product-tag">Formal &amp; Daily</span>
+                        </div>
+                        <div class="product-body">
+                            <h3>Pants &amp; Trousers</h3>
+                            <p>Well-stitched daily pants and formal trousers ready for work, occasions, and alterations on site.</p>
+                            <div class="product-chips">
+                                <span>Pants</span>
+                                <span>Trousers</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-media">
+                            <img src="assets/images/product-innerwear.jpg" alt="Soft folded white and navy cotton innerwear on clean wooden shelves" loading="lazy" decoding="async">
+                            <span class="product-tag">Essentials</span>
+                        </div>
+                        <div class="product-body">
+                            <h3>Innerwear</h3>
+                            <p>Soft, breathable cotton innerwear essentials chosen for all-day comfort and lasting wear.</p>
+                            <div class="product-chips">
+                                <span>Cotton Essentials</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-media">
+                            <img src="assets/images/product-shorts-tracks.jpg" alt="Neatly folded casual shorts and track pants" loading="lazy" decoding="async">
+                            <span class="product-tag">Comfort Wear</span>
+                        </div>
+                        <div class="product-body">
+                            <h3>Shorts &amp; Tracks</h3>
+                            <p>Relaxed-fit shorts and track pants ideal for home wear, morning walks, and casual outings.</p>
+                            <div class="product-chips">
+                                <span>Shorts</span>
+                                <span>Track Pants</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-media">
+                            <img src="assets/images/product-lungis.jpg" alt="Stack of classic checkered South Indian cotton lungis" loading="lazy" decoding="async">
+                            <span class="product-tag">Traditional</span>
+                        </div>
+                        <div class="product-body">
+                            <h3>Lungis</h3>
+                            <p>Classic checkered and solid cotton lungis offering breathable traditional comfort for daily use.</p>
+                            <div class="product-chips">
+                                <span>Cotton Lungis</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-media">
+                            <img src="assets/images/product-sarees-blouses.jpg" alt="Folded silk and cotton sarees with matching unstitched blouse pieces" loading="lazy" decoding="async">
+                            <span class="product-tag">Ladies Wear</span>
+                        </div>
+                        <div class="product-body">
+                            <h3>Sarees &amp; Blouse Pieces</h3>
+                            <p>Graceful sarees and matching blouse pieces — with custom stitching, pico, and fall done right in store.</p>
+                            <div class="product-chips">
+                                <span>Sarees</span>
+                                <span>Blouse Pieces</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="products-cta text-center fade-in-up">
+                    <p>Looking for a specific size, fabric, or color? Message us and we'll be glad to help.</p>
+                    <a href="https://wa.me/916300869724?text=Hello%20Prabhu%20Tailors%2C%20I%20would%20like%20to%20check%20available%20clothing%20in%20store." target="_blank" rel="noopener" class="btn btn-primary">
+                        <i class="fab fa-whatsapp" aria-hidden="true"></i> Ask About Availability
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Shop Gallery Section -->
+        <section id="gallery" class="gallery section bg-light">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="section-eyebrow">Shop Gallery</span>
+                    <h2>Inside Prabhu Tailors</h2>
+                    <p>A closer look at our workspace, tailoring craft, and clothing collections.</p>
+                </div>
+
+                <div class="gallery-grid fade-in-up">
+                    <button type="button" class="gallery-item gallery-item-wide" data-caption="Our Welcoming Shop Interior" aria-label="View photo: Our Welcoming Shop Interior">
+                        <img src="assets/images/gallery-interior.jpg" alt="Interior of Prabhu Tailors showing navy walls, wooden fabric shelves, and cutting table" loading="lazy" decoding="async">
+                        <div class="gallery-caption">
+                            <span>Shop Interior</span>
+                            <i class="fas fa-expand" aria-hidden="true"></i>
+                        </div>
+                    </button>
+
+                    <button type="button" class="gallery-item" data-caption="Precision Cutting &amp; Tailoring Craft" aria-label="View photo: Precision Cutting and Tailoring Craft">
+                        <img src="assets/images/gallery-stitching.jpg" alt="Tailor shears, measuring tape, chalk, and navy suiting fabric on wooden workbench" loading="lazy" decoding="async">
+                        <div class="gallery-caption">
+                            <span>Tailoring Craft</span>
+                            <i class="fas fa-expand" aria-hidden="true"></i>
+                        </div>
+                    </button>
+
+                    <button type="button" class="gallery-item" data-caption="Curated Clothing &amp; Fabric Shelves" aria-label="View photo: Curated Clothing and Fabric Shelves">
+                        <img src="assets/images/gallery-collection.jpg" alt="Boutique shelving displaying sarees, pressed shirts, trousers, and tailoring fabrics" loading="lazy" decoding="async">
+                        <div class="gallery-caption">
+                            <span>Clothing Collections</span>
+                            <i class="fas fa-expand" aria-hidden="true"></i>
+                        </div>
+                    </button>
+
+                    <button type="button" class="gallery-item" data-caption="Ladies Blouse &amp; Saree Detailing" aria-label="View photo: Ladies Blouse and Saree Detailing">
+                        <img src="assets/images/services.png" alt="Embroidered green blouse displayed with silk sarees" loading="lazy" decoding="async">
+                        <div class="gallery-caption">
+                            <span>Ladies Stitching</span>
+                            <i class="fas fa-expand" aria-hidden="true"></i>
+                        </div>
+                    </button>
+
+                    <button type="button" class="gallery-item" data-caption="Gents Fabric Selection &amp; Fitting" aria-label="View photo: Gents Fabric Selection and Fitting">
+                        <img src="assets/images/gents.png" alt="Tailor inspecting suiting fabrics with measuring tape" loading="lazy" decoding="async">
+                        <div class="gallery-caption">
+                            <span>Gents Tailoring</span>
+                            <i class="fas fa-expand" aria-hidden="true"></i>
+                        </div>
+                    </button>
+
+                    <button type="button" class="gallery-item" data-caption="Dedicated Sewing &amp; Finishing Table" aria-label="View photo: Dedicated Sewing and Finishing Table">
+                        <img src="assets/images/hero.png" alt="Vintage sewing machine with rich navy and gold fabrics" loading="lazy" decoding="async">
+                        <div class="gallery-caption">
+                            <span>Sewing Studio</span>
+                            <i class="fas fa-expand" aria-hidden="true"></i>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="about section">
+            <div class="container">
+                <div class="about-flex fade-in-up">
+                    <div class="about-image">
+                        <div class="about-photo-frame">
+                            <img src="assets/images/gallery-interior.jpg" alt="Prabhu Tailors shop interior at Nammi Doddi Centre, Devada" loading="lazy" decoding="async">
+                        </div>
+                        <div class="about-badge">
+                            <i class="fas fa-heart" aria-hidden="true"></i>
+                            <div>
+                                <strong>Family-Owned</strong>
+                                <span>Personal Care &amp; Trust</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-text">
+                        <span class="section-eyebrow">About Us</span>
+                        <h2>Serving Devada With Passion &amp; Precision</h2>
+                        <p class="lead">A neighborhood tailoring shop built on honest work, friendly service, and care for every stitch.</p>
+                        <p><strong>PRABHU TAILORS</strong> is a family-run tailoring shop and readymade clothing store managed by <strong>M. Vijaya Kumar</strong> and <strong>M. Jaya</strong>. From custom-fitted blouses and shirts to alterations and everyday clothing essentials, we take pride in offering dependable quality at fair prices for every customer who walks through our doors.</p>
+
+                        <div class="about-highlights">
+                            <div class="about-highlight-item">
+                                <i class="fas fa-user-check" aria-hidden="true"></i>
+                                <div>
+                                    <strong>Managed Personally</strong>
+                                    <span>M. Vijaya Kumar &amp; M. Jaya</span>
+                                </div>
+                            </div>
+                            <div class="about-highlight-item">
+                                <i class="fas fa-tshirt" aria-hidden="true"></i>
+                                <div>
+                                    <strong>Complete Solutions</strong>
+                                    <span>Ladies &amp; Gents Tailoring + Readymade</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="about-actions">
+                            <a href="#contact" class="btn btn-primary">
+                                <i class="fas fa-map-marker-alt" aria-hidden="true"></i> Visit Our Shop
+                            </a>
+                            <a href="tel:+916300869724" class="btn btn-outline-navy">
+                                <i class="fas fa-phone-alt" aria-hidden="true"></i> Call Us
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Reviews Section -->
+        <section id="reviews" class="reviews section bg-light">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="section-eyebrow">Testimonials</span>
+                    <h2>What Our Customers Say</h2>
+                    <p>Trusted by the community for excellent fitting, friendly service, and fair pricing.</p>
+                </div>
+
+                <div class="reviews-grid fade-in-up">
+                    <article class="review-card">
+                        <div class="quote-icon" aria-hidden="true"><i class="fas fa-quote-left"></i></div>
+                        <div class="stars" aria-label="5 out of 5 stars">
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                        </div>
+                        <p>"Excellent stitching quality and perfect fit for my shirts. Very affordable as well!"</p>
+                        <h3>&mdash; Rajesh K.</h3>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="quote-icon" aria-hidden="true"><i class="fas fa-quote-left"></i></div>
+                        <div class="stars" aria-label="5 out of 5 stars">
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                        </div>
+                        <p>"Great experience. The blouse was stitched exactly as I requested and delivered on time."</p>
+                        <h3>&mdash; Lakshmi P.</h3>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="quote-icon" aria-hidden="true"><i class="fas fa-quote-left"></i></div>
+                        <div class="stars" aria-label="5 out of 5 stars">
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
+                        </div>
+                        <p>"Family run shop with very friendly owners. I am a regular customer for all my alterations."</p>
+                        <h3>&mdash; Anand V.</h3>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Map Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="section-eyebrow">Visit Us</span>
+                    <h2>We Look Forward to Welcoming You</h2>
+                    <p>Stop by our store in Devada or reach out directly by phone or WhatsApp.</p>
+                </div>
+
+                <div class="contact-grid fade-in-up">
+                    <div class="contact-info">
+                        <div class="contact-card">
+                            <div class="contact-icon"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></div>
+                            <div>
+                                <h3>Location</h3>
+                                <p>Nammi Doddi Centre<br>Ward no : 77, Devada<br>Visakhapatnam, India - 530031</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon"><i class="fas fa-phone-alt" aria-hidden="true"></i></div>
+                            <div>
+                                <h3>Call Us</h3>
+                                <p><a href="tel:+916300869724">+91 63008 69724</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon contact-icon-wa"><i class="fab fa-whatsapp" aria-hidden="true"></i></div>
+                            <div>
+                                <h3>WhatsApp</h3>
+                                <p><a href="https://wa.me/916300869724" target="_blank" rel="noopener">Chat with us directly</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon"><i class="fas fa-clock" aria-hidden="true"></i></div>
+                            <div>
+                                <h3>Business Hours</h3>
+                                <p>9:00 AM to 8:00 PM<br>(Mon - Sun)</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon"><i class="fas fa-wallet" aria-hidden="true"></i></div>
+                            <div>
+                                <h3>Payments Accepted</h3>
+                                <p>PhonePe, Google Pay, BharatPe, Cash</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3800.741916327653!2d83.1558299!3d17.5413159!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a390d4f3bcf0703%3A0xbc226dbcc09569de!2sNammi%20Doddi%20Centre%2C%20Devada!5e0!3m2!1sen!2sin!4v1712604000000!5m2!1sen!2sin" title="Prabhu Tailors Google Maps Location" style="border:0; width:100%; height:100%;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <div class="map-overlay-btn">
+                            <a href="https://maps.app.goo.gl/Y1hPBiWTHHxTfNqq9" target="_blank" rel="noopener" class="btn btn-gold">
+                                <i class="fas fa-location-arrow" aria-hidden="true"></i> Get Directions
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container text-center">
-            <h3>PRABHU TAILORS</h3>
-            <p>Ladies & Gents | Complete Clothing Solutions</p>
-            <div class="social-links">
-                <a href="https://wa.me/916300869724" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-                <a href="tel:+916300869724" aria-label="Call Us"><i class="fas fa-phone"></i></a>
-                <a href="https://maps.app.goo.gl/Y1hPBiWTHHxTfNqq9" target="_blank" rel="noopener" aria-label="Google Maps"><i class="fas fa-map-marker-alt"></i></a>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>PRABHU TAILORS</h3>
+                    <p class="footer-tagline">Ladies &amp; Gents | Complete Clothing Solutions</p>
+                    <p class="footer-desc">Family-run custom tailoring and readymade clothing store managed by M. Vijaya Kumar &amp; M. Jaya in Devada, Visakhapatnam.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Tailoring Services</a></li>
+                        <li><a href="#products">Readymade Collection</a></li>
+                        <li><a href="#gallery">Shop Gallery</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Visit &amp; Contact</h4>
+                    <p>Nammi Doddi Centre, Ward no : 77<br>Devada, Visakhapatnam - 530031</p>
+                    <p class="footer-hours">Open Daily: 9:00 AM – 8:00 PM</p>
+                    <div class="social-links">
+                        <a href="https://wa.me/916300869724" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+                        <a href="tel:+916300869724" aria-label="Call Prabhu Tailors"><i class="fas fa-phone-alt" aria-hidden="true"></i></a>
+                        <a href="https://maps.app.goo.gl/Y1hPBiWTHHxTfNqq9" target="_blank" rel="noopener" aria-label="Open Google Maps Directions"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></a>
+                    </div>
+                </div>
             </div>
-            <p class="copyright">&copy; <span id="year"></span> Prabhu Tailors. All Rights Reserved.</p>
+
+            <div class="footer-bottom">
+                <p class="copyright">&copy; <span id="year"></span> Prabhu Tailors. All Rights Reserved.</p>
+            </div>
         </div>
     </footer>
 
-    <!-- Fixed Action Buttons -->
-    <div class="fixed-actions">
-        <a href="tel:+916300869724" class="action-btn call-btn" aria-label="Call Us">
-            <i class="fas fa-phone-alt"></i>
+    <!-- Lightbox Modal for Shop Gallery -->
+    <div class="lightbox" id="gallery-lightbox" role="dialog" aria-modal="true" aria-label="Gallery Image Preview" aria-hidden="true">
+        <button type="button" class="lightbox-close" aria-label="Close image preview">
+            <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="lightbox-nav lightbox-prev" aria-label="Previous image">
+            <i class="fas fa-chevron-left" aria-hidden="true"></i>
+        </button>
+        <figure class="lightbox-figure">
+            <img id="lightbox-img" src="" alt="">
+            <figcaption id="lightbox-caption"></figcaption>
+        </figure>
+        <button type="button" class="lightbox-nav lightbox-next" aria-label="Next image">
+            <i class="fas fa-chevron-right" aria-hidden="true"></i>
+        </button>
+    </div>
+
+    <!-- Floating Action Buttons -->
+    <div class="fixed-actions" aria-label="Quick Contact Actions">
+        <a href="tel:+916300869724" class="action-btn call-btn" aria-label="Call +91 63008 69724">
+            <i class="fas fa-phone-alt" aria-hidden="true"></i>
+            <span class="action-tooltip">Call Us</span>
         </a>
-        <a href="https://wa.me/916300869724" class="action-btn wa-btn" aria-label="WhatsApp Us" target="_blank" rel="noopener">
-            <i class="fab fa-whatsapp"></i>
+        <a href="https://wa.me/916300869724?text=Hello%20Prabhu%20Tailors%2C%20I%20would%20like%20to%20enquire." class="action-btn wa-btn" aria-label="Chat on WhatsApp" target="_blank" rel="noopener">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+            <span class="action-tooltip">WhatsApp Us</span>
         </a>
     </div>
 
